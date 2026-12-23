@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 836 >>
+stream
+BT /F1 12 Tf 50 760 Td 18 TL
+(Pushpanjay Kumar) Tj T*
+(Computer Science Undergraduate | Java & Python Developer) Tj T*
+(I build and test functional applications with Java, Python and REST APIs.) Tj T*
+(B.Tech CSE student (class of 2028)) Tj T*
+(Maharishi Markandeshwar (Deemed to be University), Ambala) Tj T*
+(Aug 2024 - May 2028) Tj T*
+(Java Developer Intern - CodSoft (Remote)) Tj T*
+(Jan 2025 - Mar 2025) Tj T*
+(Built 3+ Java console applications using OOP, improving functional accuracy by 40%) Tj T*
+(Used OOP design and exception handling to cut debugging time by 20%) Tj T*
+(Followed clean coding practices and wrote basic unit tests) Tj T*
+(Skills: Java, Python, SQL, HTML, CSS, Spring Boot, Android SDK, MySQL) Tj T*
+(Tools: Git, GitHub, Postman, VS Code, IntelliJ IDEA, JIRA) Tj T*
+(Email: Pushpanjayk1607@gmail.com) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1198
+%%EOF
